@@ -159,5 +159,5 @@ Manual results are intentionally blank. Restore baseline between tests.
 
 ## Author
 
-Mohan Prasath — Cybersecurity and IAM portfolio project.
+Kathiravan — Cybersecurity and IAM portfolio project.
 
